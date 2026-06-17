@@ -1,0 +1,12 @@
+# Overflowing Dustbin Detection - Dataset Config
+# Priority: 3 (20% weight)
+
+path: dataset/overflowing_dustbin
+train: train/images
+val: train/images  # fallback if no val split
+
+# Classes
+nc: 2
+names:
+  0: unattended_trash_bags
+  1: overflowing_bin

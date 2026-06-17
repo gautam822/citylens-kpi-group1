@@ -1,0 +1,16 @@
+# Garbage on Road Detection - Dataset Config
+# Priority: 2 (30% weight)
+
+path: dataset/garbage_road
+train: images/train
+val: images/val
+test: images/test
+
+# Classes
+nc: 5
+names:
+  0: household_waste      # Plastic bags, food wrappers, paper, cardboard
+  1: industrial_waste     # Small debris from construction sites, metal scraps
+  2: organic_waste        # Rotten fruits/vegetables, fallen leaves, twigs
+  3: bottles_containers   # PET bottles, plastic bags
+  4: discarded_furniture  # Broken chairs, mattresses, wooden planks

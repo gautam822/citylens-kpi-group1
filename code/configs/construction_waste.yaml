@@ -1,0 +1,11 @@
+# Construction & Demolition Waste Detection - Dataset Config
+# Priority: 1 (50% weight)
+
+path: dataset/construction_waste
+train: train/images
+val: train/images  # using train as val since dataset is small
+
+# Classes
+nc: 1
+names:
+  0: construction_waste
